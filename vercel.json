@@ -1,3 +1,8 @@
 {
-  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }]
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{*.html,*.png,*.ico,css/**,js/**,components/**}"
+    }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
 }
