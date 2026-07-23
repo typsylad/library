@@ -14,12 +14,11 @@ app.use(express.json());
 // Serve the browser's automatic /favicon.ico request with our PNG icon so it
 // never falls through to the 404 handler (which sets a restrictive CSP).
 app.get("/favicon.ico", (req, res) => {
-  res.sendFile(path.join(__dirname, "favicon.png"));
+  res.sendFile(path.join(__dirname, "public", "favicon.png"));
 });
 
-// Serve all static site files (HTML/CSS/JS/images). On Vercel these are
-// bundled into the function via "includeFiles" in vercel.json.
-app.use(express.static(path.join(__dirname)));
+// Serve all static site files (HTML/CSS/JS/images) from public/ folder
+app.use(express.static(path.join(__dirname, 'public')));
 
 // ---------- Mappers (DB snake_case -> API camelCase) ----------
 function mapBook(row) {
