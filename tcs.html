@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VFU Library – Terms & Conditions</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="css/theme.css" rel="stylesheet">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <div class="page-header text-white py-4">
+    <div class="container">
+      <h2 class="fw-bold mb-0">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-file-text me-2" viewBox="0 0 16 16">
+          <path d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
+          <path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2zm10-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1z"/>
+        </svg>
+        Terms & Conditions
+      </h2>
+      <p class="mb-0 mt-1 opacity-75">Library membership and borrowing rules</p>
+    </div>
+  </div>
+
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-sm border-0">
+          <div class="card-body p-4 p-lg-5">
+            <h4 class="fw-bold mb-4">1. Acceptance of Terms</h4>
+            <p>By accessing and using the Victoria Falls University (VFU) Library website, you agree to comply with and be bound by these Terms & Conditions. If you do not agree with any part of these terms, you may not use our services.</p>
+
+            <h4 class="fw-bold mb-4 mt-5">2. Library Membership</h4>
+            <p>Library membership is open to all currently enrolled students, faculty, and staff of Victoria Falls University. You must provide accurate and complete information during registration. Each member is responsible for maintaining the confidentiality of their account credentials.</p>
+
+            <h4 class="fw-bold mb-4 mt-5">3. Borrowing Rules</h4>
+            <ul>
+              <li>Books may be borrowed for a period of 7 to 30 days, as selected at the time of rental.</li>
+              <li>A maximum of 5 books may be borrowed at any one time per member.</li>
+              <li>Books must be returned by the specified due date to avoid late fees.</li>
+              <li>Overdue books will incur a fine of ZMW 5.00 per day per book.</li>
+              <li>Lost or damaged books must be reported immediately and the member will be charged the full replacement cost.</li>
+            </ul>
+
+            <h4 class="fw-bold mb-4 mt-5">4. Prohibited Conduct</h4>
+            <ul>
+              <li>Sharing your account credentials with another person is strictly prohibited.</li>
+              <li>Misusing, defacing, or damaging library property will result in membership suspension.</li>
+              <li>Unauthorized commercial use of library resources is not permitted.</li>
+            </ul>
+
+            <h4 class="fw-bold mb-4 mt-5">5. Privacy</h4>
+            <p>Your personal information is collected and handled in accordance with our <a href="privacy.html">Privacy Policy</a>. We do not share your data with third parties without your consent, except as required by law.</p>
+
+            <h4 class="fw-bold mb-4 mt-5">6. Limitation of Liability</h4>
+            <p>VFU Library shall not be liable for any indirect, incidental, or consequential damages arising from the use or inability to use our services, including but not limited to loss of data or academic materials.</p>
+
+            <h4 class="fw-bold mb-4 mt-5">7. Modifications</h4>
+            <p>We reserve the right to modify these terms at any time. Members will be notified of significant changes via email or website notice. Continued use of the service after changes constitutes acceptance of the updated terms.</p>
+
+            <h4 class="fw-bold mb-4 mt-5">8. Contact</h4>
+            <p>For questions about these terms, please contact the library at <strong>library@vfu.edu.zw</strong> or call <strong>+260 571 836 017</strong>.</p>
+
+            <p class="text-muted small mt-5"><em>Last updated: July 2026</em></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="js/include.js"></script>
+  <script>
+    document.addEventListener("componentsLoaded", function () {
+      const links = document.querySelectorAll(".navbar-nav .nav-link");
+      const current = location.pathname.split("/").pop() || "index.html";
+      links.forEach((link) => {
+        if (link.getAttribute("href") === current) link.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>

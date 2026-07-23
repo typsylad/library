@@ -1,0 +1,354 @@
+/* ============================================================
+   VFU Library — Premium University Theme
+   Colors: Deep Maroon (#6B1D3A), Gold (#C9A13B), Cream (#F8F4EB)
+   Fonts: Playfair Display (headings), Inter (body)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --vfu-maroon: #6B1D3A;
+  --vfu-maroon-dark: #4A1228;
+  --vfu-maroon-light: #8B2D4A;
+  --vfu-gold: #C9A13B;
+  --vfu-gold-light: #DFC07A;
+  --vfu-gold-dark: #A8832A;
+  --vfu-cream: #F8F4EB;
+  --vfu-cream-dark: #EDE6D5;
+  --vfu-charcoal: #2C2C2C;
+  --vfu-text: #3D3D3D;
+  --vfu-text-light: #6B6B6B;
+  --vfu-border: #E0D6C5;
+  --vfu-white: #FFFFFF;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--vfu-text);
+  background-color: var(--vfu-cream);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6,
+.fw-bold, .card-title, .navbar-brand {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* ---- Navbar ---- */
+.navbar {
+  box-shadow: 0 2px 20px rgba(107, 29, 58, 0.15);
+  border-bottom: 3px solid var(--vfu-gold);
+}
+
+.navbar.bg-primary {
+  background: linear-gradient(135deg, var(--vfu-maroon) 0%, var(--vfu-maroon-dark) 100%) !important;
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+}
+
+.navbar .nav-link {
+  position: relative;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 0;
+  margin: 0 0.6rem;
+  color: rgba(255, 255, 255, 0.8) !important;
+  transition: color 0.2s;
+}
+
+/* Gold underline animation — skip dropdown toggles so Bootstrap caret works */
+.navbar .nav-link:not(.dropdown-toggle)::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--vfu-gold);
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #fff !important;
+}
+
+.navbar .nav-link:not(.dropdown-toggle):hover::after,
+.navbar .nav-link:not(.dropdown-toggle).active::after {
+  width: 100%;
+}
+
+/* ---- Hero Section ---- */
+.hero-section {
+  position: relative;
+  background: linear-gradient(135deg, var(--vfu-maroon) 0%, var(--vfu-maroon-dark) 100%);
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(201, 161, 59, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-section .lead {
+  font-weight: 300;
+  opacity: 0.9;
+}
+
+.hero-icon {
+  opacity: 0.9;
+}
+
+/* ---- Page Header Banner ---- */
+.page-header {
+  background: linear-gradient(135deg, var(--vfu-maroon) 0%, var(--vfu-maroon-dark) 100%);
+  border-bottom: 4px solid var(--vfu-gold);
+  position: relative;
+}
+
+.page-header::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--vfu-gold), var(--vfu-gold-light), var(--vfu-gold));
+}
+
+/* ---- Cards ---- */
+.card {
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: var(--vfu-white);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.card.shadow-sm {
+  box-shadow: 0 2px 8px rgba(107, 29, 58, 0.08) !important;
+}
+
+.card.shadow-sm:hover {
+  box-shadow: 0 8px 25px rgba(107, 29, 58, 0.12) !important;
+}
+
+.card-header {
+  background: var(--vfu-white);
+  border-bottom: 2px solid var(--vfu-cream-dark);
+  font-family: 'Playfair Display', serif;
+}
+
+/* ---- Buttons ---- */
+.btn-primary {
+  background: linear-gradient(135deg, var(--vfu-maroon) 0%, var(--vfu-maroon-light) 100%);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all 0.2s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--vfu-maroon-dark) 0%, var(--vfu-maroon) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(107, 29, 58, 0.3);
+}
+
+.btn-outline-primary {
+  color: var(--vfu-maroon);
+  border: 2px solid var(--vfu-maroon);
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-outline-primary:hover {
+  background: var(--vfu-maroon);
+  border-color: var(--vfu-maroon);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.btn-outline-light {
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #fff;
+}
+
+.btn-light {
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--vfu-maroon);
+}
+
+/* ---- Badges ---- */
+.badge.bg-success {
+  background: linear-gradient(135deg, #2D7D46 0%, #3A9D5A 100%) !important;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 0.4em 0.75em;
+}
+
+.badge.bg-secondary {
+  background: #9E9E9E !important;
+  font-weight: 500;
+  padding: 0.4em 0.75em;
+}
+
+.badge.bg-warning {
+  font-weight: 500;
+  padding: 0.4em 0.75em;
+}
+
+.badge.bg-danger {
+  background: linear-gradient(135deg, #B71C1C 0%, #D32F2F 100%) !important;
+  font-weight: 500;
+  padding: 0.4em 0.75em;
+}
+
+/* ---- Stats / Feature Cards ---- */
+.stat-card {
+  border: none;
+  border-radius: 12px;
+  background: var(--vfu-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+.stat-card.border-primary::before {
+  background: linear-gradient(90deg, var(--vfu-maroon), var(--vfu-gold));
+}
+
+.stat-card.border-success::before {
+  background: linear-gradient(90deg, #2D7D46, #4CAF50);
+}
+
+.stat-card.border-warning::before {
+  background: linear-gradient(90deg, var(--vfu-gold-dark), var(--vfu-gold));
+}
+
+/* ---- Forms ---- */
+.form-control, .form-select {
+  border: 2px solid var(--vfu-border);
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--vfu-gold);
+  box-shadow: 0 0 0 3px rgba(201, 161, 59, 0.15);
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--vfu-charcoal);
+  font-size: 0.9rem;
+}
+
+.input-group-text {
+  border: 2px solid var(--vfu-border);
+  border-right: none;
+}
+
+/* ---- List Group ---- */
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid var(--vfu-cream-dark);
+  padding: 1rem 1.25rem;
+  transition: background 0.2s;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.list-group-item-action:hover {
+  background: var(--vfu-cream);
+}
+
+.list-group-item.active {
+  background: linear-gradient(135deg, var(--vfu-maroon) 0%, var(--vfu-maroon-light) 100%);
+  border-color: transparent;
+  color: #fff;
+}
+
+/* ---- Footer ---- */
+footer.bg-dark {
+  background: linear-gradient(135deg, #1A1A2E 0%, #2C2C3E 100%) !important;
+  border-top: 4px solid var(--vfu-gold);
+}
+
+footer a {
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: var(--vfu-gold-light) !important;
+}
+
+/* ---- Spinner ---- */
+.spinner-border.text-primary {
+  color: var(--vfu-maroon) !important;
+}
+
+/* ---- Dividers ---- */
+hr {
+  border-color: var(--vfu-border);
+  opacity: 0.6;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .navbar .nav-link {
+    margin: 0;
+    padding: 0.5rem 0;
+  }
+
+  .navbar .nav-link::after {
+    bottom: 0;
+  }
+}
