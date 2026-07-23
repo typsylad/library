@@ -63,7 +63,7 @@
 ### 📥 Step 1: Download the Project
 
 #### Option A — Download as ZIP (easiest)
-1. Open your web browser and go to: https://github.com/nuck118/vfu-library
+1. Open your web browser and go to: https://github.com/typsylad/vfu-library
 2. Click the green **"Code"** button
 3. Click **"Download ZIP"**
 4. Once downloaded, find the ZIP file in your **Downloads** folder
@@ -72,7 +72,7 @@
 
 #### Option B — Use Git (if you have it installed)
 ```bash
-git clone https://github.com/nuck118/vfu-library.git
+git clone https://github.com/typsylad/vfu-library.git
 ```
 
 ### 💻 Step 2: Install Node.js
