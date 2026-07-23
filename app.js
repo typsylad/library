@@ -10,7 +10,15 @@ const app = express();
 // ---------- Middleware ----------
 app.use(cors());
 app.use(express.json());
-// Serve static files (used for local dev; on Vercel static files are served natively)
+
+// Serve the browser's automatic /favicon.ico request with our PNG icon so it
+// never falls through to the 404 handler (which sets a restrictive CSP).
+app.get("/favicon.ico", (req, res) => {
+  res.sendFile(path.join(__dirname, "favicon.png"));
+});
+
+// Serve all static site files (HTML/CSS/JS/images). On Vercel these are
+// bundled into the function via "includeFiles" in vercel.json.
 app.use(express.static(path.join(__dirname)));
 
 // ---------- Mappers (DB snake_case -> API camelCase) ----------
